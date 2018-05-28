@@ -10,7 +10,7 @@ Make sure all previous release-branches has been merged to this release-branch b
 
 ## 2. Update Uno
 
-`Stuff/packages.config` contains the reference to `FuseOpen.Uno.Tool`, which is the package for the uno binary.
+`Stuff/packages.config` contains the reference to `FuseOpen.Uno.Tool`, which is the package for the uno binary. You need to update the version number there to the version of Uno the release should contain.
 
 In addition, we need to overwrite `stuff/uno.packages` with the file from the corresponding release at the [GitHub Releases page for Uno](https://github.com/fuse-open/uno/releases).
 
